@@ -11,7 +11,8 @@ gets a file here once it is settled.
 
 | # | Decision | Status |
 |---|---|---|
-| [0001](0001-license-mit.md) | clayer is licensed under MIT | Accepted 2026-12-13 |
+| [0001](0001-license-mit.md) | clayer is licensed under MIT | Accepted 2026-12-13, amended by 0002 |
+| [0002](0002-app-agpl-components-mit.md) | The clayer app is AGPL-3.0-or-later; the components stay MIT | Accepted 2026-12-13 |
 
 ## Format
 

@@ -40,8 +40,8 @@ studio's, unless that studio has agreed to it in writing.
 
 ## Theming
 
-Whatever the stack turns out to be, a tool never hard-codes a colour, font, radius or
-spacing value. It reads a named design token (`--clayer-*`), so that any studio can
+Whatever the stack turns out to be, neither a component nor the app ever hard-codes a
+colour, font, radius or spacing value. It reads a named design token (`--clayer-*`), so that any studio can
 restyle it. This is the project's founding requirement, and review will hold every
 component to it.
 
@@ -49,7 +49,14 @@ component to it.
 
 Everyone taking part agrees to the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-## License
+## Two licenses, split by directory
 
-By contributing, you agree that your contribution is licensed under the project's
-[MIT license](LICENSE).
+- Everything under [`app/`](app/), the full clayer app, is
+  [AGPL-3.0-or-later](app/LICENSE).
+- Everything else, including the components and design tokens, is [MIT](LICENSE).
+
+By contributing, you agree that your contribution is licensed under the license of the
+directory it lands in. App code may use components, but component code never imports
+anything from `app/`: doing so would carry the app's AGPL terms into every studio website
+that embeds the component. [docs/decisions/0002](docs/decisions/0002-app-agpl-components-mit.md)
+has the reasoning.

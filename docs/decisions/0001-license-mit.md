@@ -1,6 +1,6 @@
 # 0001: clayer is licensed under MIT
 
-- **Status:** Accepted
+- **Status:** Accepted. Amended for the app by [0002](0002-app-agpl-components-mit.md).
 - **Decided:** 2026-12-13, by the maintainer, by poll during repository setup
 
 ## Context

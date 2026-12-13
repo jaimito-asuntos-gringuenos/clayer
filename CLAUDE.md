@@ -11,6 +11,18 @@ manifests, frameworks, build tooling, or CI that assumes a language. A spike to 
 that decision is fine: keep it on its own branch, and say in the pull request that it
 is a spike.
 
+clayer is **both a full app and a set of components** a studio can embed in its own
+website. Every design choice has to work for both.
+
+## The license boundary is `app/`
+
+Everything under `app/` is AGPL-3.0-or-later; everything else is MIT
+([docs/decisions/0002](docs/decisions/0002-app-agpl-components-mit.md)). App code may
+import components. **Component code never imports from `app/`**, because that would carry
+AGPL terms into every studio website that embeds the component. A change that moves
+code across the boundary changes that code's license, and the pull request has to say
+so.
+
 ## Never merge into `main`, and never push to it
 
 Landing work on `main` is the maintainer's decision. Open a draft pull request, say what
@@ -51,8 +63,8 @@ has, or one line saying there is nothing to show and why. Never commit screensho
 
 ## Tokens, never literal styles
 
-A component reads its colours, type, radius and spacing from `--clayer-*` design
-tokens. A literal colour or font in a component is a bug, because it is the one thing a
+Components and app screens read their colours, type, radius and spacing from
+`--clayer-*` design tokens. A literal colour or font in either is a bug, because it is the one thing a
 studio restyling clayer cannot override.
 
 ## Example data is made up
