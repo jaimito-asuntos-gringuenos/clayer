@@ -1,0 +1,45 @@
+name: Propose a tool
+description: Something your studio needs that clayer could help with
+labels: ["tool"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! How your studio handles this today, even on paper or in a spreadsheet, is
+        the most useful thing you can tell us. Please don't include members' names or
+        anything private about a real person.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What does your studio need to keep track of, or work out?
+      placeholder: e.g. "Members never know whether their bisque has been fired yet."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How does your studio handle it today?
+      description: A clipboard by the kiln, a spreadsheet, a group chat, nothing at all?
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who would use it?
+      multiple: true
+      options:
+        - Members
+        - Staff or studio managers
+        - Instructors
+        - Kiln techs
+        - Visitors or the public
+  - type: textarea
+    id: cost
+    attributes:
+      label: What would a wrong answer cost?
+      description: Money, someone's safety, members' privacy, or just some time?
+  - type: input
+    id: size
+    attributes:
+      label: Roughly how big is your studio? (optional)
+      placeholder: e.g. "about 60 members, 2 electric kilns"
